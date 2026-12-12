@@ -1,6 +1,6 @@
 
 ---
-[README](https://github.com/annyeongee/project-lotteria/blob/main/README.md) | [README_en](https://github.com/annyeongee/project-lotteria/blob/main/README_en.md)
+[README](https://github.com/annyeongeee/project-lotteria/blob/main/README.md) | [README_en](https://github.com/annyeongeee/project-lotteria/blob/main/README_en.md)
 
 `#RedesignProject` `#Website` `#TeamProject` `#4PeopleTeam` `#Responsive` `#Mobile`
 # **Website Redesign Project Details:**
@@ -99,7 +99,7 @@ The purpose of this project is as follows:
 
 ## 3. Page-wise Features
 
-### 3.1. [Main Page](https://annyeongee.github.io/project-lotteria/index.html)
+### 3.1. [Main Page](https://annyeongeee.github.io/project-lotteria/index.html)
 
 ---
 ### 3.1.1. Side Blank Area
@@ -306,7 +306,7 @@ The purpose of this project is as follows:
 
 ---
 
-### 3.2.1. [Brand](https://annyeongee.github.io/project-lotteria/pages/brand.html)
+### 3.2.1. [Brand](https://annyeongeee.github.io/project-lotteria/pages/brand.html)
 ![12](https://github.com/user-attachments/assets/36d77ca9-4f1a-40a6-aa83-2493afff1a0d)
 
 <br/>
@@ -325,7 +325,7 @@ The purpose of this project is as follows:
 </br>
 </br>
 
-### 3.2.2. [Menu List](https://annyeongee.github.io/project-lotteria/pages/menu-list.html)
+### 3.2.2. [Menu List](https://annyeongeee.github.io/project-lotteria/pages/menu-list.html)
 ![13](https://github.com/user-attachments/assets/76e9cc0b-3ae9-43e6-9887-184ec9d1f312)
 
 <br/>
@@ -343,7 +343,7 @@ The purpose of this project is as follows:
 </br>
 </br>
 
-### 3.2.2.1. Menu Detail ([Burger](https://annyeongee.github.io/project-lotteria/pages/menu-burger01.html) / [Dessert](https://annyeongee.github.io/project-lotteria/pages/menu-dessert01.html) / [Chicken](https://annyeongee.github.io/project-lotteria/pages/menu-chicken01.html) / [Drink](https://annyeongee.github.io/project-lotteria/pages/menu-drink01.html) / [Iceshot](https://annyeongee.github.io/project-lotteria/pages/menu-iceShot01.html))
+### 3.2.2.1. Menu Detail ([Burger](https://annyeongeee.github.io/project-lotteria/pages/menu-burger01.html) / [Dessert](https://annyeongeee.github.io/project-lotteria/pages/menu-dessert01.html) / [Chicken](https://annyeongeee.github.io/project-lotteria/pages/menu-chicken01.html) / [Drink](https://annyeongeee.github.io/project-lotteria/pages/menu-drink01.html) / [Iceshot](https://annyeongeee.github.io/project-lotteria/pages/menu-iceShot01.html))
 ![14](https://github.com/user-attachments/assets/dd8a36f4-ecdd-4c96-b268-422cc1a52c82)
 
 <br/>

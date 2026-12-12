@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/annyeongee/project-lotteria/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-lotteria/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-lotteria/blob/main/README_ja.md)
+[English](https://github.com/annyeongeee/project-lotteria/blob/main/README_en.md) | [한국어](https://github.com/annyeongeee/project-lotteria/blob/main/README.md) | [日本語](https://github.com/annyeongeee/project-lotteria/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,7 +14,7 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://annyeongee.github.io/project-lotteria/
+- 바로가기 (Web-site): https://annyeongeee.github.io/project-lotteria/
 - 기획서 (Figma Slide): https://www.figma.com/deck/BugzopNrsoWS7gA4SzW5K5
   - 해당 기획서는 팀 프로젝트를 바탕으로 **김채연, Kim Chae Yeon** 이 개인적으로 정리한 것입니다.
 - 디자인 시안 (Figma): https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/project-lotteria?m=auto&t=y4JyuIv1TENEOeXH-1
@@ -140,7 +140,7 @@
 
 <br/>
 
-### [Main Page](https://annyeongee.github.io/project-lotteria/index.html)
+### [Main Page](https://annyeongeee.github.io/project-lotteria/index.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -301,7 +301,7 @@
 
 </br>
 
-### [Sub Page: Brand](https://annyeongee.github.io/project-lotteria/pages/brand.html)
+### [Sub Page: Brand](https://annyeongeee.github.io/project-lotteria/pages/brand.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -326,7 +326,7 @@
 
 <br/>
 
-### [Sub Page: Menu List](https://annyeongee.github.io/project-lotteria/pages/menu-list.html)
+### [Sub Page: Menu List](https://annyeongeee.github.io/project-lotteria/pages/menu-list.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -350,7 +350,7 @@
 
 <br/>
 
-### Sub Page: Menu Detail([Burger](https://annyeongee.github.io/project-lotteria/pages/menu-burger01.html) / [Dessert](https://annyeongee.github.io/project-lotteria/pages/menu-dessert01.html) / [Chicken](https://annyeongee.github.io/project-lotteria/pages/menu-chicken01.html) / [Drink](https://annyeongee.github.io/project-lotteria/pages/menu-drink01.html) / [Iceshot](https://annyeongee.github.io/project-lotteria/pages/menu-iceShot01.html))
+### Sub Page: Menu Detail([Burger](https://annyeongeee.github.io/project-lotteria/pages/menu-burger01.html) / [Dessert](https://annyeongeee.github.io/project-lotteria/pages/menu-dessert01.html) / [Chicken](https://annyeongeee.github.io/project-lotteria/pages/menu-chicken01.html) / [Drink](https://annyeongeee.github.io/project-lotteria/pages/menu-drink01.html) / [Iceshot](https://annyeongeee.github.io/project-lotteria/pages/menu-iceShot01.html))
 
 <details>
   <summary>Click to expand</summary>
@@ -398,7 +398,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/annyeongee
+- GitHub: https://github.com/annyeongeee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
